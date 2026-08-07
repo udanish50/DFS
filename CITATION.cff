@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: Distributional Feature Separability
+message: "Please cite the associated AIxSET 2025 paper."
+type: software
+authors:
+  - family-names: Aziz
+    given-names: Memoona
+  - family-names: Danish
+    given-names: Muhammad Umair
+version: 0.1.0
+preferred-citation:
+  type: conference-paper
+  title: "Distributional Feature Separability for Explainability of Neural Networks for Financial Credit Evaluation"
+  doi: 10.1109/AIXSET65682.2025.00024
+  year: 2025
